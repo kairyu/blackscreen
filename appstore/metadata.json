@@ -1,0 +1,50 @@
+{
+  "en-US": {
+    "subtitle": "Black screen for cleaning",
+    "keywords": "clean,cleaner,wipe,screen,display,touch,lock,block,oled,smudge,dust,cloth,blank,dark",
+    "promo": "Wipe your iPhone screen without tapping anything.",
+    "desc": "Black Screen turns your iPhone display pure black and ignores every touch, so you can wipe the screen without opening apps or pressing buttons by accident.\n\nOn OLED iPhones, black pixels are switched off, which makes smudges, fingerprints and dust easy to see.\n\nHOW TO USE\n• Open the app. The screen turns black.\n• Wipe the screen. Taps, swipes and multi-finger gestures do nothing.\n• To exit, hold two fingers still on the screen for 3 seconds. A moving cloth won't trigger it.\n\nFULL LOCKOUT WITH GUIDED ACCESS\nAn app can't block the Home gesture, Control Center or the hardware buttons. To block those too, turn on Guided Access in Settings > Accessibility > Guided Access, then triple-click the side button while Black Screen is open.\n\nPRIVACY\nNo data collected. No ads, no accounts, no network access.\n\nBlack Screen is open source: github.com/kairyu/blackscreen"
+  },
+  "ja": {
+    "subtitle": "画面掃除用のブラックスクリーン",
+    "keywords": "掃除,クリーナー,拭く,画面,ディスプレイ,タッチ無効,ロック,黒,有機EL,指紋,汚れ,ほこり,クロス",
+    "promo": "何もタップせずにiPhoneの画面を拭けます。",
+    "desc": "Black Screenは、iPhoneの画面を真っ黒にしてすべてのタッチを無視します。アプリを開いたりボタンを押したりする心配なく、画面を拭けます。\n\n有機EL搭載のiPhoneでは黒いピクセルが消灯するため、汚れや指紋、ほこりがよく見えます。\n\n使い方\n• アプリを開くと、画面が真っ黒になります。\n• 画面を拭きます。タップやスワイプ、複数の指での操作はすべて無視されます。\n• 終了するには、2本の指を3秒間動かさずに画面に置きます。動いているクロスでは反応しません。\n\nアクセスガイドで完全にロック\nアプリではホームジェスチャ、コントロールセンター、本体のボタンはブロックできません。これらもブロックするには、設定 > アクセシビリティ > アクセスガイドをオンにし、Black Screenを開いた状態でサイドボタンをトリプルクリックします。\n\nプライバシー\nデータは一切収集しません。広告、アカウント、ネットワーク通信はありません。\n\nBlack Screenはオープンソースです：github.com/kairyu/blackscreen"
+  },
+  "zh-Hans": {
+    "subtitle": "清洁屏幕用的黑屏",
+    "keywords": "清洁,擦拭,屏幕,显示屏,黑屏,触摸,锁定,禁用触控,OLED,指纹,污渍,灰尘,擦布",
+    "promo": "擦拭 iPhone 屏幕，不会误触任何内容。",
+    "desc": "Black Screen 会让 iPhone 屏幕变成纯黑，并忽略所有触摸，让你擦拭屏幕时不会误开应用或误按按钮。\n\n在 OLED 屏幕的 iPhone 上，黑色像素会熄灭，污渍、指纹和灰尘一目了然。\n\n使用方法\n• 打开应用，屏幕变成黑色。\n• 擦拭屏幕。轻点、轻扫和多指手势都不会有反应。\n• 退出时，用两根手指按住屏幕不动 3 秒。移动中的擦布不会触发。\n\n使用引导式访问完全锁定\n应用无法屏蔽主屏幕手势、控制中心和实体按钮。如需一并屏蔽，请在“设置”>“辅助功能”>“引导式访问”中开启该功能，然后在 Black Screen 打开时连按三次侧边按钮。\n\n隐私\n不收集任何数据。无广告、无账户、无网络访问。\n\nBlack Screen 是开源软件：github.com/kairyu/blackscreen"
+  },
+  "zh-Hant": {
+    "subtitle": "清潔螢幕用的黑畫面",
+    "keywords": "清潔,擦拭,螢幕,顯示器,黑畫面,觸控,鎖定,停用觸控,OLED,指紋,汙漬,灰塵,擦布",
+    "promo": "擦拭 iPhone 螢幕，不會誤觸任何內容。",
+    "desc": "Black Screen 會讓 iPhone 螢幕變成全黑，並忽略所有觸控，讓你擦拭螢幕時不會誤開 App 或誤按按鈕。\n\n在 OLED 螢幕的 iPhone 上，黑色像素會關閉，汙漬、指紋和灰塵一目了然。\n\n使用方式\n• 打開 App，螢幕會變成黑色。\n• 擦拭螢幕。點一下、滑動和多指手勢都不會有反應。\n• 要結束時，用兩根手指按住螢幕不動 3 秒。移動中的擦布不會觸發。\n\n使用引導使用模式完全鎖定\nApp 無法封鎖主畫面手勢、控制中心和實體按鈕。若要一併封鎖，請在「設定」>「輔助使用」>「引導使用模式」中開啟此功能，然後在 Black Screen 開啟時按三下側邊按鈕。\n\n隱私權\n不收集任何資料。沒有廣告、帳號或網路連線。\n\nBlack Screen 是開放原始碼軟體：github.com/kairyu/blackscreen"
+  },
+  "ko": {
+    "subtitle": "화면 청소용 검은 화면",
+    "keywords": "청소,클리너,닦기,화면,디스플레이,터치,잠금,차단,검은화면,OLED,지문,얼룩,먼지,천",
+    "promo": "아무것도 누르지 않고 iPhone 화면을 닦으세요.",
+    "desc": "Black Screen은 iPhone 화면을 완전히 검게 만들고 모든 터치를 무시합니다. 앱이 열리거나 버튼이 눌릴 걱정 없이 화면을 닦을 수 있습니다.\n\nOLED iPhone에서는 검은 픽셀이 꺼지기 때문에 얼룩, 지문, 먼지가 잘 보입니다.\n\n사용 방법\n• 앱을 열면 화면이 검게 바뀝니다.\n• 화면을 닦습니다. 탭, 스와이프, 여러 손가락 제스처에 반응하지 않습니다.\n• 종료하려면 두 손가락을 화면에 3초 동안 움직이지 않고 대고 있으세요. 움직이는 천으로는 종료되지 않습니다.\n\n사용법 유도로 완전히 잠그기\n앱은 홈 제스처, 제어 센터, 하드웨어 버튼을 막을 수 없습니다. 이것들도 막으려면 설정 > 손쉬운 사용 > 사용법 유도를 켠 다음, Black Screen이 열린 상태에서 측면 버튼을 세 번 누르세요.\n\n개인정보 보호\n어떤 데이터도 수집하지 않습니다. 광고, 계정, 네트워크 연결이 없습니다.\n\nBlack Screen은 오픈 소스입니다: github.com/kairyu/blackscreen"
+  },
+  "es-ES": {
+    "subtitle": "Pantalla negra para limpiar",
+    "keywords": "limpiar,limpieza,pantalla,negra,táctil,bloquear,toque,oled,huellas,manchas,polvo,paño",
+    "promo": "Limpia la pantalla del iPhone sin tocar nada por error.",
+    "desc": "Black Screen pone la pantalla de tu iPhone completamente negra e ignora cualquier toque, para que puedas limpiarla sin abrir apps ni pulsar botones por error.\n\nEn los iPhone con pantalla OLED, los píxeles negros se apagan, así que las manchas, huellas y el polvo se ven fácilmente.\n\nCÓMO USARLA\n• Abre la app. La pantalla se vuelve negra.\n• Limpia la pantalla. Los toques, deslizamientos y gestos con varios dedos no hacen nada.\n• Para salir, mantén dos dedos quietos en la pantalla durante 3 segundos. Un paño en movimiento no lo activa.\n\nBLOQUEO TOTAL CON ACCESO GUIADO\nUna app no puede bloquear el gesto de inicio, el centro de control ni los botones físicos. Para bloquearlos también, activa Acceso Guiado en Ajustes > Accesibilidad > Acceso Guiado y haz triple clic en el botón lateral con Black Screen abierta.\n\nPRIVACIDAD\nNo recopila ningún dato. Sin anuncios, sin cuentas y sin acceso a la red.\n\nBlack Screen es de código abierto: github.com/kairyu/blackscreen"
+  },
+  "fr-FR": {
+    "subtitle": "Écran noir pour le nettoyage",
+    "keywords": "nettoyer,nettoyage,écran,noir,tactile,bloquer,verrouiller,oled,traces,poussière,chiffon",
+    "promo": "Nettoyez l’écran de votre iPhone sans rien toucher par erreur.",
+    "desc": "Black Screen rend l’écran de votre iPhone entièrement noir et ignore tous les touchers. Vous pouvez l’essuyer sans ouvrir d’app ni appuyer sur un bouton par erreur.\n\nSur les iPhone à écran OLED, les pixels noirs sont éteints : traces, empreintes et poussière sont faciles à repérer.\n\nUTILISATION\n• Ouvrez l’app. L’écran devient noir.\n• Essuyez l’écran. Les touchers, balayages et gestes à plusieurs doigts sont ignorés.\n• Pour quitter, maintenez deux doigts immobiles sur l’écran pendant 3 secondes. Un chiffon en mouvement ne déclenche rien.\n\nVERROUILLAGE COMPLET AVEC ACCÈS GUIDÉ\nUne app ne peut pas bloquer le geste d’accueil, le centre de contrôle ni les boutons physiques. Pour les bloquer aussi, activez Accès guidé dans Réglages > Accessibilité > Accès guidé, puis appuyez trois fois sur le bouton latéral lorsque Black Screen est ouverte.\n\nCONFIDENTIALITÉ\nAucune donnée collectée. Pas de publicité, pas de compte, pas d’accès réseau.\n\nBlack Screen est open source : github.com/kairyu/blackscreen"
+  },
+  "de-DE": {
+    "subtitle": "Schwarzes Display zum Putzen",
+    "keywords": "reinigen,putzen,wischen,bildschirm,display,schwarz,touch,sperren,oled,fingerabdruck,staub",
+    "promo": "Wische dein iPhone-Display, ohne versehentlich etwas anzutippen.",
+    "desc": "Black Screen macht das Display deines iPhone komplett schwarz und ignoriert jede Berührung. So kannst du den Bildschirm wischen, ohne versehentlich Apps zu öffnen oder Tasten zu drücken.\n\nAuf iPhones mit OLED-Display sind schwarze Pixel ausgeschaltet, daher siehst du Schlieren, Fingerabdrücke und Staub besonders gut.\n\nSO FUNKTIONIERT ES\n• Öffne die App. Der Bildschirm wird schwarz.\n• Wische den Bildschirm. Tippen, Wischen und Gesten mit mehreren Fingern bewirken nichts.\n• Zum Beenden zwei Finger 3 Sekunden lang ruhig auf den Bildschirm halten. Ein bewegtes Tuch löst das nicht aus.\n\nVOLLSTÄNDIGE SPERRE MIT GEFÜHRTEM ZUGRIFF\nEine App kann die Home-Geste, das Kontrollzentrum und die Tasten nicht sperren. Um auch diese zu sperren, aktiviere „Geführter Zugriff“ unter Einstellungen > Bedienungshilfen > Geführter Zugriff und drücke bei geöffneter Black Screen dreimal die Seitentaste.\n\nDATENSCHUTZ\nEs werden keine Daten erfasst. Keine Werbung, keine Konten, kein Netzwerkzugriff.\n\nBlack Screen ist Open Source: github.com/kairyu/blackscreen"
+  }
+}
