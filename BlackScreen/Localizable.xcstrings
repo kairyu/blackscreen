@@ -1,0 +1,190 @@
+{
+  "sourceLanguage": "en",
+  "version": "1.0",
+  "strings": {
+    "Hold two fingers still for %lld seconds to exit": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2本の指を%lld秒間動かさずに置くと終了します"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "两根手指按住不动 %lld 秒即可退出"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "兩根手指按住不動 %lld 秒即可結束"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "두 손가락을 %lld초 동안 움직이지 않고 대고 있으면 종료됩니다"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantén dos dedos quietos durante %lld segundos para salir"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maintenez deux doigts immobiles pendant %lld secondes pour quitter"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zum Beenden zwei Finger %lld Sekunden lang ruhig halten"
+          }
+        }
+      }
+    },
+    "Wipe mode off": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ワイプモード終了"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "擦拭模式已关闭"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "擦拭模式已關閉"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "닦기 모드 꺼짐"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo limpieza desactivado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode nettoyage désactivé"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wischmodus aus"
+          }
+        }
+      }
+    },
+    "Wipe Again": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "もう一度拭く"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再次擦拭"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再次擦拭"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다시 닦기"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limpiar de nuevo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nettoyer à nouveau"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erneut wischen"
+          }
+        }
+      }
+    },
+    "To block the Home gesture and buttons too, use Guided Access: Settings > Accessibility > Guided Access.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ホームジェスチャやボタンもブロックするには、アクセスガイドを使ってください：設定 > アクセシビリティ > アクセスガイド"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如需同时屏蔽主屏幕手势和按钮，请使用引导式访问：设置 > 辅助功能 > 引导式访问。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "若也要封鎖主畫面手勢和按鈕，請使用引導使用模式：設定 > 輔助使用 > 引導使用模式。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "홈 제스처와 버튼도 차단하려면 사용법 유도를 사용하세요: 설정 > 손쉬운 사용 > 사용법 유도."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para bloquear también el gesto de inicio y los botones, usa Acceso Guiado: Ajustes > Accesibilidad > Acceso Guiado."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour bloquer aussi le geste d’accueil et les boutons, utilisez Accès guidé : Réglages > Accessibilité > Accès guidé."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um auch die Home-Geste und die Tasten zu sperren, nutze „Geführter Zugriff“: Einstellungen > Bedienungshilfen > Geführter Zugriff."
+          }
+        }
+      }
+    }
+  }
+}
