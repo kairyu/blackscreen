@@ -32,6 +32,10 @@ struct WipeView: View {
         // Swiping from an edge needs a second swipe before iOS acts on it.
         .defersSystemGestures(on: .all)
         .task {
+            #if DEBUG
+            // For App Store screenshots: launch with -KeepHint to keep the hint on screen.
+            if ProcessInfo.processInfo.arguments.contains("-KeepHint") { return }
+            #endif
             try? await Task.sleep(for: .seconds(4))
             withAnimation(.easeOut(duration: 1)) { showHint = false }
         }
