@@ -10,7 +10,12 @@ struct BlackScreenApp: App {
 }
 
 struct RootView: View {
+    #if DEBUG
+    // For App Store screenshots: launch with -ShowDoneScreen to skip the exit gesture.
+    @State private var isWiping = !ProcessInfo.processInfo.arguments.contains("-ShowDoneScreen")
+    #else
     @State private var isWiping = true
+    #endif
     @Environment(\.scenePhase) private var scenePhase
 
     var body: some View {
